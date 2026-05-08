@@ -1,0 +1,4 @@
+# Ignore everything except the excalidraw file
+* 
+!.gitignore
+!website-flow.excalidraw
